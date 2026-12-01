@@ -8,7 +8,7 @@ classes: wide
 
 ### Berry College
 
-- DAT401 / ECO425: [Causal Inference](/files/dat420syllabus.pdf)
+- DAT401 / ECO425: [Causal Inference](/files/dat420syllabus.docx)
 
 - ECO401: [Microeconomics](/files/eco401syllabus.pdf)
 
