@@ -23,6 +23,4 @@ At Berry College, I teach economics, statistics, data analytics, and causal infe
 **[LinkedIn](https://www.linkedin.com/in/alexmarsellaecon)** ·
 **[Twitter](https://twitter.com/EconMarsella)**
 
-**Research interests:** Housing markets and land-use regulation; short-term rental regulation; urban and local public policy; crime and neighborhood development; causal inference and applied econometrics.
-
 **Contact:** [amarsella@berry.edu](mailto:amarsella@berry.edu)
