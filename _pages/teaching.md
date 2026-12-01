@@ -18,15 +18,14 @@ classes: wide
 
 - ECO110: [Markets & Society](/files/ECO110_syllabus-3.pdf)
 
-### West Virginia University
+### West Virginia University (as Instructor of Record)
 - ECON482: Applied Economic Research 
 
 - ECON301: Intermediate Microeconomic Theory 
 
-- ECON201: Principles of Microeconomics -
+- ECON201: Principles of Microeconomics 
 
 - ECON200: Survey of Economics 
 
-- ECON202: Principles of Macroeconomics -- Fall 2019
 
 
