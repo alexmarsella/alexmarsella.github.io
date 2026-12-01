@@ -1,6 +1,6 @@
 ---
 permalink: /fm/
-title: "Quantitative Methods for Business"
+title: "Quantitative Methods"
 author_profile: false
 ---
 
