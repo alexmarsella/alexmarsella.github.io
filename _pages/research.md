@@ -42,7 +42,7 @@ classes: wide
 *with S. Charlu* · Major Revision under review at **Contemporary Economic Policy**
 
 **[Did New York City's Airbnb Ban Lower Rents? Evidence from Local Law 18](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7341298)**  
-Under review
+Major Revision in progress at **Journal of Regional Science**
 
 **Zoning Reform and the Geography of Housing Production: Evidence from Minneapolis 2040**
 Under review
