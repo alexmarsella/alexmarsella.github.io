@@ -13,4 +13,4 @@ redirect_from:
   title="Alex Marsella CV">
 </iframe>
 
-You can download my CV [here](/files/CV-23.pdf).
+You can download my CV [here](/files/CV-24.pdf).
